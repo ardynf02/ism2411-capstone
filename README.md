@@ -1,7 +1,7 @@
 
 # ISM2411 Capstone — Employee Retention Analysis
 
-[![Capstone Video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Capstone Video](https://img.youtube.com/vi/Op3F41I6EX0/0.jpg)](https://www.youtube.com/watch?v=Op3F41I6EX0)
 
 **Author:** Ardyn Fernandez  
 **Course:** ISM2411 – Python for Business  
